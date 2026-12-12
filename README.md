@@ -11,4 +11,3 @@ Keys: drag or arrows (Shift for bigger steps) move the hole · N new world · Sp
 
 Run locally: `python3 -m http.server 8433` and open http://127.0.0.1:8433/.
 
-Built with Claude Code.
